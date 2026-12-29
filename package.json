@@ -21,14 +21,14 @@
     "check": "oxlint && oxfmt"
   },
   "dependencies": {
-    "@astrojs/react": "^7.1.10",
-    "@base-ui/react": "^1.9.0",
-    "@fontsource-variable/inter": "^6.0.0",
+    "@astrojs/react": "^7.1.11",
+    "@base-ui/react": "^1.10.0",
+    "@fontsource-variable/inter": "^6.0.1",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.1",
+    "astro": "^7.5.4",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
-    "lucide-react": "^1.91.0",
+    "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "shadcn": "^4.24.1",
@@ -38,11 +38,11 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
-    "typescript": "^7.0.2"
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
+    "typescript": "^7.1.2"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.31.0"
 }
